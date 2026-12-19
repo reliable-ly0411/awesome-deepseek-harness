@@ -102,6 +102,7 @@ The hottest category — giving text-only models "eyes."
 | [OakcoderX/solopup-memory](https://github.com/OakcoderX/solopup-memory) | MIT public-beta text memory for DSH with original-source references, project scopes and correction history; `dsh plugin --profile desktop add solopup-memory@0.21.0-beta.2 --ignore-scripts` | 1 |
 | [dongsheng123132/task-passport](https://github.com/dongsheng123132/task-passport) | Durable task passport + offline TaskPack handoff: versioned local task state, packed into a single offline file another harness or machine can land, with machine-level facts downgraded at pack time; install via `dsh plugin --profile web add task-passport@0.3.2` | 10 |
 | [gezi-wen/sage-mem](https://github.com/gezi-wen/sage-mem) | Cross-session memory: every memory is a local Markdown file, only matching passages are injected; typed memories + custom tags, installable via `dsh plugin add sage-mem` | 32 |
+| [wobuxcm/dsh-incognito](https://github.com/wobuxcm/dsh-incognito) | Per-session incognito mode: independent memory in/out switches (blocks AgentMemory injection & reporting), header toggle UI, visibility isolation and live burn-after-read | 0 |
 
 ### 🎨 Web UI, Skins & Desktop Pets
 
@@ -123,13 +124,14 @@ The hottest category — giving text-only models "eyes."
 | [weibaohui/dsh-fireworks](https://github.com/weibaohui/dsh-fireworks) | Fireworks celebration engine: event-driven shows above the chat window while the agent codes (welcome / per-turn / tool sparks / milestone / finale / failure dud), token usage decides size & splendour; installable via `dsh plugin add @weibaohui/dsh-fireworks` | 0 |
 | [Moonshile/moonshile-dsh-plugins](https://github.com/Moonshile/moonshile-dsh-plugins) | Re-sorts sidebar workspaces by last activity once per day; stable order within the day | 2 |
 | [weibaohui/dsh-sidebar-tidy](https://github.com/weibaohui/dsh-sidebar-tidy) | Sidebar tidy: when plugins pile up, the rows under 'New session' get crowded with panel and plugin entries. This plugin folds them all — global panel rows, plugin-injected entry rows (own and third-party alike), and bottom entries — into a single menu button whose secondary menu triggers each entry exactly as before; keep any entry permanently visible with a name whitelist, and the button turns into an icon when the sidebar collapses to a narrow rail. Installable via `dsh plugin add @weibaohui/dsh-sidebar-tidy` | 0 |
-| [12we21/cute-fat-fish-pet](https://github.com/12we21/cute-fat-fish-pet) | A chibi blue-haired maid desktop pet for the DSH Web UI with 106 hand-drawn transparent animations, desktop wandering, chat through local Ollama or the DSH online models, and optional screen watching (installable via `dsh plugin add github:12we21/cute-fat-fish-pet#path:/src`) | 1 |
+| [12we21/cute-fat-fish-pet](https://github.com/12we21/cute-fat-fish-pet) | A chibi blue-haired maid desktop pet for the DSH Web UI with 106 hand-drawn transparent animations, desktop wandering, chat through local Ollama or the DSH online models, and optional screen watching (installable via `dsh plugin add github:12we21/cute-fat-fish-pet#path:/src`) | 43 |
 | [VictorKozachek/dsh-user-code-block](https://github.com/VictorKozachek/dsh-user-code-block) | Syntax highlighting, copy button and monochrome mode for fenced code blocks in DSH user messages — the chat renders them as plain text by default; installable via `dsh plugin --profile desktop add dsh-user-code-block` | 1 |
 | [mengge237/dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) | dsh-composer-ease: adds a completion popup to the DSH Web composer, plus bracket and quote pairing and wrap-on-selection; nothing else in the UI changes | 0 |
 | [dongsheng123132/dsh-move-up](https://github.com/dongsheng123132/dsh-move-up) | One item in the workspace menu that moves a workspace to the top of the sidebar once, through the host workspace registry — no favorites, pins or automatic re-sorting; installable via `dsh plugin --profile desktop add dsh-move-up@0.3.0` | 0 |
 | [kadaliao/dsh-atlas](https://github.com/kadaliao/dsh-atlas) | Your macOS Photos library on a night globe that zooms to street level: glowing footprints, trips drawn as flight arcs you can replay as a story, on this day in your photos, and a model that can search your photos and move the map. Read-only. Install: `dsh plugin --profile web add @kadaliao/dsh-atlas`. | 0 |
 | [ppy-web/dsh-audio-reactive](https://github.com/ppy-web/dsh-audio-reactive) | Audio-reactive visual background theme powered by audioMotion-analyzer for DSH Web & Desktop (streaming TTS, music panel, dictation, microphone, browser audio sharing & Windows loopback), with 17 presets and idle immersive overlay; installable via dsh plugin add dsh-audio-reactive | 0 |
 | [leliu/dsh-sidechat-plus](https://github.com/leliu/dsh-sidechat-plus) | Quote side chat messages, trace branches and follow replies in DSH Desktop. Install with `dsh plugin --profile desktop add github:leliu/dsh-sidechat-plus`. | 0 |
+| [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | Find interactive projects in DSH chat, try them in the sidebar and draft an attributed remix prompt. `dsh plugin --profile web add @beacon-ai-labs/dsh-explore` | 1 |
 
 ### 🖥️ TUI & Desktop
 
@@ -152,7 +154,7 @@ The hottest category — giving text-only models "eyes."
 | --- | --- | --- |
 | [dryw/dsh-egm](https://github.com/dryw/dsh-egm) | Elephant-Goldfish Model for DSH: draft design specs with a context-rich Elephant, then challenge them with fresh, read-only Goldfish reviewers. Install: `dsh plugin --profile web add dsh-egm` (npm: `dsh-egm`). | 6 |
 | [flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) | SSH remote workspaces for DSH with parallel projects across hosts, file browsing and editing, recursive search, terminals, Git diffs, and Agent tools to edit, build and test remotely. Optional IDE layout. | 286 |
-| [leoan698-tom/dsh-sessivra](https://github.com/leoan698-tom/dsh-sessivra) | Sessivra: send messages between DSH sessions and receive linked replies; native @ context references and managed task review within one Host/profile. Prerelease; Node.js 24+. Install: `dsh plugin --profile web add dsh-plugin-sessivra@0.3.0-dev.64`. | 1 |
+| [leoan698-tom/dsh-sessivra](https://github.com/leoan698-tom/dsh-sessivra) | Sessivra: within one Host/profile, send messages between DSH sessions and receive linked replies, with native @ context references and managed task review. Prerelease; Node.js 24+. Install with DSH stopped: `dsh plugin --profile web add dsh-plugin-sessivra@0.3.0-dev.64`, then start DSH. | 4 |
 | [Q00/ouroboros](https://github.com/Q00/ouroboros/tree/main/integrations/dsh-plugin) | Config-only bundle mounting Ouroboros via MCP: 36 interview/Seed/execution/eval/evolution workflow tools | 5839 |
 | [xmanrui/dsh-im](https://github.com/xmanrui/dsh-im) | 9-channel IM bots for DSH via QR/credentials: Feishu, WeChat, DingTalk, WeCom, QQ, Slack, Telegram, Discord, WhatsApp | 1307 |
 | [zh667/TokenLedger](https://github.com/zh667/TokenLedger) | Sidebar usage panel attributing tokens to relay site (New API/Sub2API/DeepSeek balance), today/month/total + heatmap | 199 |
@@ -225,6 +227,7 @@ The hottest category — giving text-only models "eyes."
 | [kadaliao/dsh-bots](https://github.com/kadaliao/dsh-bots) | Grok-style bot teams: hire a ready-made team (one-person company, software squad, content studio, research desk) where each bot has its own persona, model, skills, memory and scheduled tasks; a dispatcher hands the work out as tasks, a board tracks every request, and you can message the team from Feishu/Lark, Telegram, Slack or Discord. Install: `dsh plugin --profile web add @kadaliao/dsh-bots`. | 92 |
 | [kadaliao/dsh-images](https://github.com/kadaliao/dsh-images) | A `generate_image` tool backed by your provider's image model: pictures show in the conversation, an Images panel collects them as a gallery, every picture shows what it cost, and it can edit from reference images or assemble looping GIFs. Install: `dsh plugin --profile web add @kadaliao/dsh-images`. | 0 |
 | [mimierZBL/dsh-costline](https://github.com/mimierZBL/dsh-costline) | Whole-turn token usage, estimated DeepSeek cost, and a local session ledger for DSH; install with `dsh plugin --profile web add @mimier/dsh-costline@0.1.0`. | 0 |
+| [omagents/omagents](https://github.com/omagents/omagents) | DSH Host + Web Client bundle: 34 skills, MCP search fallback and developer integrations, deep research, Python environments, and native background subagents with a durable Job Board and reconnectable Web UI. Install: `dsh plugin --profile web add @omagents/omagents-dsh` (npm: `@omagents/omagents-dsh`). | 329 |
 
 ### 📚 Skills
 
@@ -273,7 +276,7 @@ The hottest category — giving text-only models "eyes."
 
 | Project | Description | ⭐ |
 | --- | --- | --- |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | Official repo: Everything is a Plugin | 293k |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | Official repo: Everything is a Plugin | 296k |
 | [cordiverse/cordis](https://github.com/cordiverse/cordis) | Meta-framework of spatiotemporal composability — the plugin runtime behind DSH | 8488 |
 | [cordiverse/paper](https://github.com/cordiverse/paper) | *A Programming Paradigm for Spatiotemporal Composability* (Cordis design paper) | — |
 | [@deepseek-ai/dsh](https://www.npmjs.com/package/@deepseek-ai/dsh) | Official npm package: `npx @deepseek-ai/dsh web` to launch | — |
