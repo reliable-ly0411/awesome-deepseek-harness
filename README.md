@@ -81,6 +81,7 @@ The hottest category — giving text-only models "eyes."
 | [Lum1104/dsh-browser](https://github.com/Lum1104/dsh-browser) | Chrome sidebar extension that lets DSH operate your browser directly — no vision required | 648 |
 | [taxueseek/argo](https://github.com/taxueseek/argo) | Agent search tool: Chinese/English/academic/code/shopping/finance/news/encyclopedia | 123 |
 | [CorsenAI/deepseek-harness-connector](https://github.com/CorsenAI/deepseek-harness-connector) | Chrome extension + local companion plugin: one exact DSH session reads and acts only in the Chrome tabs you explicitly attach, in your own signed-in profile — 21 browser actions, secrets masked in the page, loopback only; installable via `dsh plugin --profile web add` from the release tarball | 0 |
+| [tubeagentkit/dsh-getyoutubetranscript](https://github.com/tubeagentkit/dsh-getyoutubetranscript) | Config-only plugin that mounts the hosted GetYouTubeTranscript MCP server: YouTube transcripts in any caption language, YouTube search, channels and playlists (API key required). Install: `dsh plugin --profile web add github:tubeagentkit/dsh-getyoutubetranscript` | 0 |
 
 ### 🧠 Memory
 
@@ -228,6 +229,8 @@ The hottest category — giving text-only models "eyes."
 | [kadaliao/dsh-images](https://github.com/kadaliao/dsh-images) | A `generate_image` tool backed by your provider's image model: pictures show in the conversation, an Images panel collects them as a gallery, every picture shows what it cost, and it can edit from reference images or assemble looping GIFs. Install: `dsh plugin --profile web add @kadaliao/dsh-images`. | 0 |
 | [mimierZBL/dsh-costline](https://github.com/mimierZBL/dsh-costline) | Whole-turn token usage, estimated DeepSeek cost, and a local session ledger for DSH; install with `dsh plugin --profile web add @mimier/dsh-costline@0.1.0`. | 0 |
 | [omagents/omagents](https://github.com/omagents/omagents) | DSH Host + Web Client bundle: 34 skills, MCP search fallback and developer integrations, deep research, Python environments, and native background subagents with a durable Job Board and reconnectable Web UI. Install: `dsh plugin --profile web add @omagents/omagents-dsh` (npm: `@omagents/omagents-dsh`). | 329 |
+| [bulkpublish/dsh-plugin-bulkpublish](https://github.com/bulkpublish/dsh-plugin-bulkpublish) | Connects DSH to the BulkPublish MCP server so the model can draft, schedule, publish and analyse social media posts, manage media, and handle inbox conversations and comments across 15 social platforms. Install: `dsh plugin --profile web add dsh-plugin-bulkpublish` (npm: `dsh-plugin-bulkpublish`). | 0 |
+| [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) | Multi-model OpenAI- & Anthropic-compatible LLM provider & token pricing plugin for DSH (226+ models via one API key; `dsh.bundle.patch` -> `cordis.patch.yml`, MIT). Install: `dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`. | 0 |
 
 ### 📚 Skills
 
@@ -251,6 +254,7 @@ The hottest category — giving text-only models "eyes."
 | [reliable-ly0411/babeldoc-pdf-translate](https://github.com/reliable-ly0411/babeldoc-pdf-translate) | BabelDOC PDF translation skill for DSH, also packaged as a Codex plugin: bilingual output, custom glossaries and local typesetting; install under `.dsh/skills/babeldoc-pdf-translate` | 0 |
 | [zabuxie/vc-voice-train-skill](https://github.com/zabuxie/vc-voice-train-skill) | RVC voice training skill for DSH: dataset QA, fix for the RVC 20240604 audio_norm defect (silent broadband-noise output), objective acceptance (flat/harmonics/band energy), 40k/32k pipelines, cloud-GPU SOP | 10 |
 | [kysr04/dsh-pitfall-memory](https://github.com/kysr04/dsh-pitfall-memory) | Mistake ledger skill for DSH: a repeat failure becomes a Markdown entry whose key field is the detection signal — how to recognise the same wall in three seconds — plus the command that gets you off it; entries are retrieved before similar tasks. Install under `.dsh/skills/dsh-pitfall-memory` | 0 |
+| [PerryLink/dsh-industry-research](https://github.com/PerryLink/dsh-industry-research) | Industry and company research domain pack for dsh: methodology skills, industry-chain mapping, public-source policy/news tracking, company research cards and auditable research reports; research only, not investment advice. Install: `dsh plugin --profile web add dsh-industry-research@0.3.41`. | 231 |
 
 ### 🚀 Apps & Runtimes Built on DSH
 
@@ -296,6 +300,7 @@ The hottest category — giving text-only models "eyes."
 | [dseek.app dsh CLI guide](https://dseek.app/cli) | Unofficial dsh cheat sheet: `npx @deepseek-ai/dsh web`, Node.js requirement, headless profile and plugin commands, sourced from the official repo and npm page (community) | — |
 | [DSH Learn](https://dshlearn.com) | English learning site for dsh: getting-started guides, MCP setup, plugin installs, a community extensions directory, and release/news tracking, with sources cited (community) | — |
 | [DeepSeekDSH](https://deepseekdsh.com/) | dsh community learning site: install and troubleshooting tutorials, plugin and MCP guides, provider configuration and release tracking, bilingual EN/中文 (community) | — |
+| [goo-yyh/deepseek-harness-docs](https://github.com/goo-yyh/deepseek-harness-docs) | [Unofficial DSH reference](https://www.deepseek-harness-docs.com/en/start) with full-text search and links to the same topic across 13 languages. | 0 |
 **Official docs:** [development.md](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/development.md) · [architecture.md](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/architecture.md) · [cordis-primer](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/cordis-primer.md) · [cordis-tutorial](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/cordis-tutorial/index.md) (7 plugin tutorials) · [cookbook](https://github.com/deepseek-ai/deepseek-harness/tree/master/docs/cookbook) · [capability-seams](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/capability-seams.md)
 
 ## 🤝 Community

@@ -81,6 +81,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [Lum1104/dsh-browser](https://github.com/Lum1104/dsh-browser) | Chrome 侧边栏扩展,让 DSH 直接操控浏览器——无需视觉能力 | 648 |
 | [taxueseek/argo](https://github.com/taxueseek/argo) | 为 agent 打造的搜索工具:中/英/学术/代码/购物/金融/新闻/百科 | 123 |
 | [CorsenAI/deepseek-harness-connector](https://github.com/CorsenAI/deepseek-harness-connector) | Chrome 扩展 + 本地 companion 插件：让一个精确的 DSH 会话只读取和操作你明确附加的 Chrome 标签页（在你自己已登录的配置文件里）——21 个浏览器动作，敏感字段在页面内先脱敏，仅走 127.0.0.1；通过 `dsh plugin --profile web add` 从 Release tarball 安装 | 0 |
+| [tubeagentkit/dsh-getyoutubetranscript](https://github.com/tubeagentkit/dsh-getyoutubetranscript) | 纯配置插件，挂载托管的 GetYouTubeTranscript MCP 服务：获取任意字幕语言的 YouTube 字幕文本、YouTube 搜索、频道与播放列表（需 API Key）。安装：`dsh plugin --profile web add github:tubeagentkit/dsh-getyoutubetranscript` | 0 |
 
 ### 🧠 记忆插件
 
@@ -228,6 +229,8 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [kadaliao/dsh-images](https://github.com/kadaliao/dsh-images) | 给模型一个 `generate_image` 工具，用你供应商的生图模型出图：图直接显示在对话里，「图片」面板收成图库，每张图标出费用，支持参考图改图和循环 GIF 动图。安装：`dsh plugin --profile web add @kadaliao/dsh-images`。 | 0 |
 | [mimierZBL/dsh-costline](https://github.com/mimierZBL/dsh-costline) | 显示整轮 token 用量、DeepSeek 估算费用和本地会话总账；安装：`dsh plugin --profile web add @mimier/dsh-costline@0.1.0`。 | 0 |
 | [omagents/omagents](https://github.com/omagents/omagents) | DSH Host 与 Web Client 插件包：34 个技能、MCP 搜索回退与开发工具集成、深度研究、Python 环境，以及带持久化 Job Board 和可重连 Web 界面的原生后台子代理。安装：`dsh plugin --profile web add @omagents/omagents-dsh`（npm：`@omagents/omagents-dsh`）。 | 329 |
+| [bulkpublish/dsh-plugin-bulkpublish](https://github.com/bulkpublish/dsh-plugin-bulkpublish) | 将 DSH 连接到 BulkPublish MCP 服务器，让模型在 15 个社交平台上起草、排期、发布和分析社交媒体帖子，管理媒体素材，并处理收件箱会话与帖子评论。安装：`dsh plugin --profile web add dsh-plugin-bulkpublish`（npm：`dsh-plugin-bulkpublish`）。 | 0 |
+| [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) | 多模型 LLM Provider 与实时价格目录插件（一个 OpenAI/Anthropic 兼容 Key 调用 226+ 模型；`dsh.bundle.patch` -> `cordis.patch.yml`，MIT）。安装：`dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`。 | 0 |
 
 ### 📚 Skills 与技能包
 
@@ -251,6 +254,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [reliable-ly0411/babeldoc-pdf-translate](https://github.com/reliable-ly0411/babeldoc-pdf-translate) | 面向 DSH 的 BabelDOC PDF 翻译技能，同时提供 Codex 插件封装：双语输出、自定义术语及本地排版；安装到 `.dsh/skills/babeldoc-pdf-translate` | 0 |
 | [zabuxie/vc-voice-train-skill](https://github.com/zabuxie/vc-voice-train-skill) | RVC 音色训练技能：数据集体检、修复 RVC 20240604 归一化缺陷（静默输出宽带噪声）、客观音质验收（平坦度/谐波/频段）、40k/32k 全流程、云 GPU 训练 SOP | 10 |
 | [kysr04/dsh-pitfall-memory](https://github.com/kysr04/dsh-pitfall-memory) | 面向 DSH 的错题本技能：每次重复出现的失败沉淀成一条 Markdown 条目，最关键的是「检测信号」——三秒内怎么认出又撞上同一堵墙——以及脱离它的命令；同类任务开工前先检索。安装到 `.dsh/skills/dsh-pitfall-memory` | 0 |
+| [PerryLink/dsh-industry-research](https://github.com/PerryLink/dsh-industry-research) | dsh 行业与公司研究领域包：方法论技能、产业链梳理、公开来源政策/新闻跟踪、公司研究卡片与可审计研究报告；仅供研究，不构成投资建议。安装：`dsh plugin --profile web add dsh-industry-research@0.3.41`。 | 231 |
 
 ### 🚀 集成 DSH 的应用与运行时
 
@@ -296,6 +300,7 @@ DeepSeek Harness 是 DeepSeek AI 开源的 agent harness。它的核心哲学是
 | [dseek.app dsh CLI 指南](https://dseek.app/cli) | 非官方 dsh 速查：`npx @deepseek-ai/dsh web`、Node.js 版本要求、headless profile 与插件命令，来源为官方仓库与 npm 页面(社区) | — |
 | [DSH Learn](https://dshlearn.com) | 英文 dsh 学习站：入门指南、MCP 配置、插件安装、社区扩展目录，以及版本/新闻跟踪，内容标注来源(社区) | — |
 | [DeepSeekDSH](https://deepseekdsh.com/) | dsh 社区学习站：安装与排错教程、插件与 MCP 指南、供应商配置与版本跟踪，中英双语（社区） | — |
+| [goo-yyh/deepseek-harness-docs](https://github.com/goo-yyh/deepseek-harness-docs) | [非官方 DSH 文档站](https://www.deepseek-harness-docs.com/start)，提供全文检索，可在 13 种语言之间切换查看同一主题。 | 0 |
 **官方文档:** [development.md](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/development.md) · [architecture.md](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/architecture.md) · [cordis-primer](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/cordis-primer.md) · [cordis-tutorial](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/cordis-tutorial/index.md)(7 篇插件教程) · [cookbook](https://github.com/deepseek-ai/deepseek-harness/tree/master/docs/cookbook) · [capability-seams](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/capability-seams.md)
 
 ## 🤝 社区
